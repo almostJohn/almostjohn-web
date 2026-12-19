@@ -28,12 +28,18 @@ export function JournalList() {
 					))}
 				</div>
 			}
-			experiencesChildren={
-				<div className="flex flex-col divide-y divide-neutral-800"></div>
-			}
-			technicalChildren={
-				<div className="flex flex-col divide-y divide-neutral-800"></div>
-			}
+			experiencesChildren={<EmptyList />}
+			technicalChildren={<EmptyList />}
 		/>
+	);
+}
+
+function EmptyList() {
+	return (
+		<div className="flex flex-col items-center justify-center rounded-md border-2 border-dashed border-neutral-800 p-10 text-center">
+			<p className="text-center text-sm text-neutral-500">
+				No entries yet. Come back later.
+			</p>
+		</div>
 	);
 }
