@@ -1,4 +1,5 @@
 import { Container } from "@/components/Container";
+import { JournalListWrapper } from "@/components/JournalListWrapper";
 import { Projects } from "@/components/Projects";
 
 export default function HomePage() {
@@ -71,6 +72,10 @@ export default function HomePage() {
 					</a>
 					.
 				</p>
+				<div className="flex flex-col gap-2">
+					<p className="section-heading">Engineering Journal</p>
+					<JournalListWrapper />
+				</div>
 				<div className="flex flex-col gap-1.5">
 					<p className="section-heading">Projects</p>
 					<Projects />
