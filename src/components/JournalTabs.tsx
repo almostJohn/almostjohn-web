@@ -60,7 +60,7 @@ export function JournalTabs({
 				))}
 			</div>
 			<div className="-mt-2 w-full border-t border-neutral-800" />
-			<div>{tabContent[activeTab]}</div>
+			<div className="-mt-2">{tabContent[activeTab]}</div>
 		</div>
 	);
 }
