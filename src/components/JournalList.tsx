@@ -7,6 +7,10 @@ const journalEntries: { slug: string; title: string }[] = [
 		slug: "from-discord-bots-to-software-engineering",
 		title: "From Discord Bots to Software Engineering",
 	},
+	{
+		slug: "beyond-discord-bots",
+		title: "Beyond Discord Bots",
+	},
 ];
 
 export function JournalList() {

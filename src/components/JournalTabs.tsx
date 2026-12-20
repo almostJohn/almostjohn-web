@@ -42,7 +42,7 @@ export function JournalTabs({
 
 	return (
 		<div className="flex flex-col gap-4">
-			<div className="flex items-center gap-2">
+			<div className="flex items-center">
 				{tabItems.map((tab) => (
 					<button
 						key={tab.id}
@@ -60,7 +60,7 @@ export function JournalTabs({
 				))}
 			</div>
 			<div className="-mt-2 w-full border-t border-neutral-800" />
-			<div>{tabContent[activeTab]}</div>
+			<div className="-mt-2">{tabContent[activeTab]}</div>
 		</div>
 	);
 }
