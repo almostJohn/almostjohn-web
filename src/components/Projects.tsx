@@ -72,7 +72,7 @@ const projects: Project[] = [
 
 export function Projects() {
 	return (
-		<div className="flex flex-col divide-y divide-neutral-800">
+		<div className="flex flex-col divide-y divide-neutral-800 before:border-t before:border-neutral-800 last:border-b last:border-neutral-800">
 			{projects.map((project) => {
 				if (!project.href) {
 					return (
