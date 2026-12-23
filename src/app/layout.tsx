@@ -2,6 +2,7 @@ import { siteConfig } from "@/config/site";
 import "@/styles/globals.css";
 import type { Metadata } from "next";
 import type { PropsWithChildren } from "react";
+import { Nav } from "@/components/Nav";
 import { cn } from "@/util/cn";
 import { fontSans } from "@/util/fonts";
 
@@ -50,7 +51,14 @@ export default function RootLayout({ children }: PropsWithChildren) {
 					fontSans.className,
 				)}
 			>
-				<div className="relative flex min-h-svh flex-col">{children}</div>
+				<div className="relative flex min-h-svh flex-col">
+					<div className="mx-auto mt-8 w-full max-w-2xl p-6 sm:mt-10 sm:p-8">
+						<div className="flex flex-col gap-6 sm:gap-8">
+							<Nav />
+							{children}
+						</div>
+					</div>
+				</div>
 			</body>
 		</html>
 	);
