@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { truncate } from "@/util/truncate";
 
 const links = [
 	{
@@ -33,8 +34,8 @@ export function Nav() {
 			</Link>
 			/
 			{slug ? (
-				<span aria-current="page" className="truncate">
-					{formatSlug(slug)}
+				<span aria-current="page" title={formatSlug(slug)} className="truncate">
+					{truncate(formatSlug(slug), 28)}
 				</span>
 			) : (
 				links.map((link, index) => (
