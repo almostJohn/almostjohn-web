@@ -1,5 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
+import { truncate } from "@/util/truncate";
 
 const journalEntries: { slug: string; title: string; date: string }[] = [
 	{
@@ -25,7 +26,9 @@ export function JournalList() {
 				>
 					<div className="flex min-w-0 items-center gap-2">
 						<span className="text-sm text-neutral-400">{journal.date}</span>
-						<p className="truncate text-sm font-medium">{journal.title}</p>
+						<p title={journal.title} className="truncate text-sm font-medium">
+							{truncate(journal.title, 28)}
+						</p>
 					</div>
 					<div className="mr-4">
 						<ArrowUpRight className="size-4 shrink-0 opacity-0 transition-opacity group-hover:opacity-100" />
